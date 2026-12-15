@@ -30,9 +30,7 @@ fn fail(msg: impl std::fmt::Display) -> ExitCode {
     ExitCode::FAILURE
 }
 
-fn usage() -> ! {
-    eprintln!(
-        "usage: sigmaos-dm-verity <command>\n\
+const USAGE: &str = "usage: sigmaos-dm-verity <command>\n\
          \n\
          commands:\n\
          \x20 spec save <name> --data D --hash H [options]\n\
@@ -45,9 +43,16 @@ fn usage() -> ! {
          \x20 create <spec-name> <dm-name> <sectors>\n\
          \x20 status <dm-name>\n\
          \x20 table <dm-name>\n\
-         \x20 remove <dm-name>"
-    );
+         \x20 remove <dm-name>";
+
+fn usage() -> ! {
+    eprintln!("{USAGE}");
     std::process::exit(2);
+}
+
+fn help() -> ! {
+    println!("{USAGE}");
+    std::process::exit(0);
 }
 
 fn parse_spec_args(rest: &[String]) -> Result<VeritySpec, String> {
@@ -101,7 +106,7 @@ fn parse_spec_args(rest: &[String]) -> Result<VeritySpec, String> {
 fn main() -> ExitCode {
     let args: Vec<String> = std::env::args().skip(1).collect();
     if args.iter().any(|a| a == "--help" || a == "-h") {
-        usage();
+        help();
     }
     let Some((cmd, rest)) = args.split_first() else {
         usage();
