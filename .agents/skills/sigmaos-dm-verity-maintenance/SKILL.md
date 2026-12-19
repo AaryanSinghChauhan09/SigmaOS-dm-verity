@@ -1,6 +1,6 @@
 ---
 name: sigmaos-dm-verity-maintenance
-description: Maintain SigmaOS-dm-verity (system): dm-verity component
+description: "Maintain SigmaOS-dm-verity (system): dm-verity component"
 ---
 
 # SigmaOS-dm-verity Maintenance & Parity Skill
