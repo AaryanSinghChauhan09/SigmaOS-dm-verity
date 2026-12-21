@@ -7,7 +7,7 @@ description = "dm-verity image management"
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-dm-verity"]
 depends_on = []
 
 [maturity]
