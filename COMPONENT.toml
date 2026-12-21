@@ -3,7 +3,7 @@ name = "SigmaOS-dm-verity"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "dm-verity component"
+description = "dm-verity image management"
 upstream = []
 
 [contract]

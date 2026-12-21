@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** dm-verity component
+- **Description:** dm-verity image management
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-dm-verity` · Version `0.1.0` · Kind `filesystem` · Category `Filesystem`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
