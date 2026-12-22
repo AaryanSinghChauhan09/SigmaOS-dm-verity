@@ -1,6 +1,6 @@
 # SigmaOS-dm-verity
 
-- **Description:** dm-verity component
+- **Description:** dm-verity image management
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 2 source file(s), ~772 non-empty LOC
 - **Tests:** `tests/` present
