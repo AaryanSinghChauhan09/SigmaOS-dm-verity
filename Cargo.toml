@@ -3,7 +3,7 @@ name = "SigmaOS-dm-verity"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "SigmaOS dm-verity component - filesystem"
+description = "dm-verity image management"
 
 [lib]
 name = "dm_verity"
