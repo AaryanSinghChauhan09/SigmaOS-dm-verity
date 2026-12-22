@@ -4,7 +4,7 @@ dm-verity component
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-dm-verity`
 - **Maturity:** Implemented
 - **Language:** rust
 
